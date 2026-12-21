@@ -4,7 +4,6 @@
 name: clean_csv.py
 
 on:
-  pull_request:
     branches:
     - main
 
